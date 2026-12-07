@@ -5,6 +5,18 @@ All notable changes to Ratel (formerly Honey Badger OS) are documented in this f
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.4] - 2026-12-06
+
+### Fixed
+- Reject incomplete package plans and invalid catalog identifiers; preserve installed requirements and track shared action dependencies and authorization.
+- Refresh metadata before live package resolution; distinguish native inventory from foreign package sources.
+- Harden Slackware mirror selection, administrative tool detection, package matching, upgrade and SlackBuild authorization, and failure checkpoint handling.
+- Keep Docker provisioning and authorization separate from general development setup.
+
+### Qualification
+- Candidate CI passed on the supported disposable Linux lifecycle matrix, including interrupted-run recovery. Native Slackware ARM64 minimal configuration lifecycle was tested on an earlier candidate without changing system packages. Full Slackware package installation, upgrades and SlackBuilds remain experimental.
+- Experimental Python planning core retains version 0.1.0.
+
 ## [3.0.3] - 2026-12-04
 
 ### Fixed

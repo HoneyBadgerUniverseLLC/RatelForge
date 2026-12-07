@@ -105,7 +105,7 @@ ENDPM
     components="$(hb_effective_components)"
     cat > "$share_dir/install-info" << ENDINFO
 # Ratel Forge install metadata — generated $(date -u +%Y-%m-%dT%H:%M:%SZ)
-HONEY_BADGER_VERSION="${HONEY_BADGER_VERSION:-3.0.3}"
+HONEY_BADGER_VERSION="${HONEY_BADGER_VERSION:-3.0.4}"
 HONEY_BADGER_CODENAME="${HONEY_BADGER_CODENAME:-Fearless}"
 HONEY_BADGER_INSTALL_TYPE="${HONEY_BADGER_INSTALL_TYPE:-full}"
 HONEY_BADGER_COMPONENTS="${components}"
@@ -156,7 +156,7 @@ show_post_install() {
     [[ "${_HB_POST_INSTALL_SHOWN:-0}" == "1" ]] && return 0
     _HB_POST_INSTALL_SHOWN=1
     local install_type="${HONEY_BADGER_INSTALL_TYPE:-full}"
-    local version="${HONEY_BADGER_VERSION:-3.0.3}"
+    local version="${HONEY_BADGER_VERSION:-3.0.4}"
     local codename="${HONEY_BADGER_CODENAME:-}"
     # A preview must not claim the machine was provisioned.
     local completion="installation complete"

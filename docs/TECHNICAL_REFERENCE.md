@@ -181,7 +181,7 @@ Generated metadata:
 `~/.local/share/honey-badger/install-info`
 
 ```bash
-HONEY_BADGER_VERSION="3.0.3"
+HONEY_BADGER_VERSION="3.0.4"
 HONEY_BADGER_CODENAME="Fearless"
 HONEY_BADGER_INSTALL_TYPE="developer"
 HONEY_BADGER_COMPONENTS="base,dev"
@@ -255,7 +255,7 @@ com.github.tchx84.Flatseal
 - One entry per line; entries may contain spaces for package-manager flags.
 - `#` starts a comment; blank lines are ignored.
 - Section names must match `^[A-Z0-9_]+$`.
-- Slackware also uses `BASE_SETS` and `DEVELOPER_SETS` for disk sets.
+- Slackware uses explicit package names; no whole disk-series operations.
 
 Component mapping (`hb_component_for_label`):
 
@@ -307,7 +307,7 @@ Written by `hb_json_write`:
 
 ```json
 {
-  "honey_badger_version": "3.0.3",
+  "honey_badger_version": "3.0.4",
   "distro": "arch",
   "install_type": "full",
   "components": "base,dev,apps",
@@ -391,7 +391,7 @@ containers.
 
 `ratelforge/` is a dependency-free Python package (3.9+, version `0.1.0`) that
 plans work without performing it. It is intentionally separate from the Bash
-provisioners (release line `3.0.3`); the two version numbers describe different
+provisioners (release line `3.0.4`); the two version numbers describe different
 artifacts and are not meant to be unified while the Python core is
 experimental. The shell installer remains the supported provisioning path.
 
@@ -488,7 +488,8 @@ remaining source references them.
   `~/.tmux.conf`, which is never overwritten.
 - Debian/Ubuntu expose `fd` as `fdfind` and `bat` as `batcat`.
 - Package-name validity is not checked against live repositories; unavailable
-  packages are warnings, not failures.
+  packages are generally warnings; unconfirmed Slackware package installations
+  fail their provisioning phase.
 - Service management is provider-agnostic but not verified against a running
   system in tests.
 - Slackware packages outside the official disk sets depend on `sbopkg` and
