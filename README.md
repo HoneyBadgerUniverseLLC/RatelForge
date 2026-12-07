@@ -167,3 +167,5 @@ and [HBSS.md](HBSS.md) records the security baseline the project follows.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Part of the [Honey Badger Universe workshop](https://github.com/James-HoneyBadger/James-HoneyBadger#philosophy--open-source-commitment). Built for curiosity; shared for anyone interested.
