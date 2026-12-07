@@ -181,7 +181,7 @@ Generated metadata:
 `~/.local/share/honey-badger/install-info`
 
 ```bash
-HONEY_BADGER_VERSION="3.0.3"
+HONEY_BADGER_VERSION="3.0.4"
 HONEY_BADGER_CODENAME="Fearless"
 HONEY_BADGER_INSTALL_TYPE="developer"
 HONEY_BADGER_COMPONENTS="base,dev"
@@ -307,7 +307,7 @@ Written by `hb_json_write`:
 
 ```json
 {
-  "honey_badger_version": "3.0.3",
+  "honey_badger_version": "3.0.4",
   "distro": "arch",
   "install_type": "full",
   "components": "base,dev,apps",
@@ -391,7 +391,7 @@ containers.
 
 `ratelforge/` is a dependency-free Python package (3.9+, version `0.1.0`) that
 plans work without performing it. It is intentionally separate from the Bash
-provisioners (release line `3.0.3`); the two version numbers describe different
+provisioners (release line `3.0.4`); the two version numbers describe different
 artifacts and are not meant to be unified while the Python core is
 experimental. The shell installer remains the supported provisioning path.
 

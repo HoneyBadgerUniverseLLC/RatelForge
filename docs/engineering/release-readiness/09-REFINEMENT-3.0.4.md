@@ -85,3 +85,7 @@ The latest code revision requires another CI pass before release.
   Duplicate catalog references are rejected before planning.
 - The Slackware selection and Docker failure tests use fixtures. They do not
   replace a clean installation on supported Slackware releases.
+
+## Final candidate preparation (December 6, 2026)
+
+GitHub PR #1 at `5ff144f` passed all 22 CI checks, including the disposable Linux lifecycle matrix and interrupted-run recovery. Integrated current main, updated Bash version metadata to 3.0.4 and retained Python core version 0.1.0. Local post-integration syntax, ShellCheck, desktop-layer guard, Python syntax, 69 Python unit tests and mocked Slackware safety suite passed. Fresh CI on the versioned candidate is required before tagging. Full native Slackware package installation and foreign-source inventory remain unqualified. Maintainer release approval is pending.

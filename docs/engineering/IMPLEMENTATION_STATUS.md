@@ -3,7 +3,7 @@
 ## Baseline
 
 - Repository revision: working tree based on merge commit `1cd3493`
-- Bash release: `3.0.3` (supported provisioner)
+- Bash release: `3.0.4` (supported provisioner)
 - Python package: `0.1.0` (experimental planning core, intentionally separate)
 - License: MIT
 - Current implementation: Bash shell scripts and shared libraries
